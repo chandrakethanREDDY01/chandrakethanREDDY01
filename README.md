@@ -41,8 +41,10 @@ Welcome to my GitHub profile! I'm a passionate developer building AI-powered sol
 
 ## 🌐 Connect With Me
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/P.chandrakethanreddy) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chandrakethanReddy) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]
+https://www.instagram.com/ig_chandrakethan?igsh=azdsOHRvMGNjczJo&utm_source=qr
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]
+https://www.linkedin.com/in/chandrakethan13?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chandrakethan13@gmail.com)
 
 ---
